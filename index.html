@@ -193,39 +193,23 @@
     }
     .feature-pill i{ color: var(--vam-gold); }
 
-    /* SERVICES (IMAGE BG) */
+    /* SERVICES */
     .services-bg{
-      position: relative;
-      background:
-        linear-gradient(180deg, rgba(11,11,11,.78), rgba(11,11,11,.88)),
-        url("assets/img/SouthernNational2025-38.jpg");
-      background-size: cover;
-      background-position: center;
+      background: #101010;
       color: var(--vam-text);
-      overflow:hidden;
     }
-    .services-bg .section-sub{ color: rgba(242,242,242,.70); }
-
+    .services-list{ max-width: 56rem; }
     .service{
-      background: rgba(255,255,255,.08);
-      border: 1px solid rgba(255,255,255,.18);
-      border-radius: 18px;
-      box-shadow: 0 10px 26px rgba(0,0,0,.18);
-      padding: 22px;
-      height: 100%;
-      backdrop-filter: blur(6px);
+      display: grid;
+      gap: .35rem;
+      border-top: 1px solid rgba(255,255,255,.22);
+      padding: 1rem 0;
     }
-    .service .icon{
-      width: 54px; height: 54px;
-      border-radius: 14px;
-      display:flex; align-items:center; justify-content:center;
-      background: rgba(201,164,92,.14);
-      border: 1px solid rgba(201,164,92,.35);
-      margin-bottom: 14px;
+    .service h3{ font-size: 1.125rem; font-weight: 750; margin: 0; color: #fff; }
+    .service p{ color: #d0ccc5; margin: 0; font-size: 1rem; }
+    @media (min-width: 768px){
+      .service{ grid-template-columns: 13rem 1fr; gap: 1.5rem; }
     }
-    .service .icon i{ color: var(--vam-gold-dark); font-size: 1.2rem; }
-    .service h5{ font-weight: 900; margin-bottom: 8px; color: #fff; }
-    .service p{ color: rgba(242,242,242,.78); margin: 0; font-family: "Roboto Slab", Georgia, serif; }
 
     /* SOCIALS */
     .social-pill{
@@ -561,37 +545,22 @@
     </div>
   </section>
 
-  <!-- SERVICES (IMAGE BG) -->
+  <!-- SERVICES -->
   <section class="services-bg anchor-offset" id="services">
     <div class="container">
-      <div class="text-center">
-        <h2 class="section-title">Services</h2>
-        <p class="section-sub">Everything you need to market a sale—done right and delivered organized.</p>
-      </div>
-
-      <div class="row g-4 mt-4">
-        <div class="col-12 col-lg-4">
-          <div class="service">
-            <div class="icon"><i class="fa-solid fa-bullhorn"></i></div>
-            <h5>Bull Sale Marketing</h5>
-            <p>Posters, catalogs, schedules, sale-day graphics, and ad sets—consistent across print + social.</p>
-          </div>
+      <div class="services-list">
+        <h2 class="section-title mb-4">Services</h2>
+        <div class="service">
+          <h3>Bull Sale Marketing</h3>
+          <p>Sale catalogs, posters, schedules, and ads for print and social media.</p>
         </div>
-
-        <div class="col-12 col-lg-4">
-          <div class="service">
-            <div class="icon"><i class="fa-solid fa-camera"></i></div>
-            <h5>Photo & Video</h5>
-            <p>Production photos and short promos built to stop the scroll and drive buyers to sale day.</p>
-          </div>
+        <div class="service">
+          <h3>Photo &amp; Video</h3>
+          <p>Livestock photography and short sale videos.</p>
         </div>
-
-        <div class="col-12 col-lg-4">
-          <div class="service">
-            <div class="icon"><i class="fa-solid fa-pen-nib"></i></div>
-            <h5>Design & Branding</h5>
-            <p>Logos, ads, tags, banners, and reusable templates so your operation looks premium everywhere.</p>
-          </div>
+        <div class="service">
+          <h3>Design &amp; Branding</h3>
+          <p>Farm logos, tags, banners, and reusable templates.</p>
         </div>
       </div>
     </div>
